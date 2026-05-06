@@ -14,7 +14,7 @@ public:
     {
         cout << "Public function is called!" << endl;
 
-        // Calling private function inside public function
+        
         privateFunction();
     }
 };
@@ -23,8 +23,8 @@ int main()
 {
     Demo obj;
 
-    obj.publicFunction(); // Allowed
-    // obj.privateFunction(); // Not allowed! Uncommenting this will cause an error
+    obj.publicFunction(); 
+    
 
     return 0;
 }
